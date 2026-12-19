@@ -118,3 +118,10 @@ footer {margin:30px 5.5% 0;padding:22px 0;border-top:1px solid var(--rule)}
  background-repeat:repeat; background-position:center top;
  opacity:.30;
 }
+
+/* Raised, engraved baroque relief on the unchanged cream ground. */
+.wallpaper::after {
+ opacity: .58;
+ background-size: clamp(240px, 25vw, 390px) auto;
+ filter: drop-shadow(1px 1px 0 #fff5e6);
+}
