@@ -1,0 +1,11 @@
+/* Smooth page-to-page crossfade (Chrome, Edge, Safari 18+; ignored elsewhere) */
+@view-transition { navigation: auto; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .45s; animation-timing-function: ease; }
+
+/* Foreground 3D citrus scene. Sits above the page but never blocks clicks. */
+#scene { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 5; pointer-events: none; display: none; }
+.has-scene #scene { display: block; }
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+}
