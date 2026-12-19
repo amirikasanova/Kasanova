@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<defs>
+ <radialGradient id="fruit" cx="30%" cy="25%" r="80%"><stop stop-color="#f9c66c"/><stop offset=".6" stop-color="#dc8735"/><stop offset="1" stop-color="#a65326"/></radialGradient>
+ <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#929655"/><stop offset="1" stop-color="#404e32"/></linearGradient>
+</defs>
+<path d="M51 38Q44 18 69 7Q70 27 51 38M46 32Q23 35 15 13Q39 11 46 32" fill="url(#leaf)" stroke="#4c5434"/>
+<path d="M50 38q4-16 17-28M46 32 18 15" fill="none" stroke="#bdac71"/>
+<circle cx="49" cy="61" r="28" fill="url(#fruit)" stroke="#985329" stroke-width="1.5"/>
+<path d="M41 36q7-5 16 0l-8 5Z" fill="#56603a"/>
+<g fill="#fff1cf" stroke="#c49d65" stroke-width=".8" transform="translate(75 36)">
+ <ellipse cy="-8" rx="4" ry="9"/><ellipse cy="-8" rx="4" ry="9" transform="rotate(72)"/><ellipse cy="-8" rx="4" ry="9" transform="rotate(144)"/><ellipse cy="-8" rx="4" ry="9" transform="rotate(216)"/><ellipse cy="-8" rx="4" ry="9" transform="rotate(288)"/>
+ <circle r="3" fill="#c28a37"/>
+</g>
+</svg>

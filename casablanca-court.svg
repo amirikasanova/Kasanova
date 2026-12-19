@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" role="img" aria-label="Vintage Casablanca tennis court with orange blossom, citrus fruit and a plane above an Art Deco pavilion">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#aab9ad"/><stop offset=".45" stop-color="#e5d6ad"/><stop offset="1" stop-color="#f7e4b5"/></linearGradient>
+ <linearGradient id="court" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#a87550"/><stop offset=".48" stop-color="#c39769"/><stop offset="1" stop-color="#82563d"/></linearGradient>
+ <linearGradient id="stone" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff0c8"/><stop offset=".5" stop-color="#e6c997"/><stop offset="1" stop-color="#b48a5e"/></linearGradient>
+ <radialGradient id="orange" cx="30%" cy="23%" r="78%"><stop stop-color="#ffd078"/><stop offset=".3" stop-color="#ef9d42"/><stop offset=".75" stop-color="#c56829"/><stop offset="1" stop-color="#874521"/></radialGradient>
+ <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d9b59"/><stop offset=".45" stop-color="#58613b"/><stop offset="1" stop-color="#303c2c"/></linearGradient>
+ <linearGradient id="wood" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#ebbf79"/><stop offset=".2" stop-color="#97613c"/><stop offset=".55" stop-color="#c08a51"/><stop offset="1" stop-color="#613921"/></linearGradient>
+ <pattern id="net" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0h10v10" fill="none" stroke="#55483a" stroke-opacity=".65" stroke-width="1"/></pattern>
+ <pattern id="strings" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0h10v10" fill="none" stroke="#e0c79a" stroke-width="1.4"/></pattern>
+ <pattern id="peel" width="13" height="15" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#753d20" opacity=".3"/><circle cx="9" cy="10" r=".8" fill="#fff0b0" opacity=".55"/></pattern>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".76" numOctaves="3" stitchTiles="stitch"/></filter>
+ <filter id="shadow"><feGaussianBlur stdDeviation="9"/></filter>
+ <g id="leaflet">
+  <path d="M0 0Q22-47 78-42Q58-3 0 0Z" fill="url(#leaf)" stroke="#40432d" stroke-width="1.5"/>
+  <path d="M1 0Q36-20 75-40M21-10l4-17m10 11 8-19m-3 15 19 1m-28 5 15 1" stroke="#c4ac72" stroke-opacity=".7" fill="none" stroke-width="1"/>
+ </g>
+ <g id="blossom">
+  <g fill="#fff2d1" stroke="#c9a775" stroke-width="1.2">
+   <ellipse cy="-13" rx="7" ry="15"/><ellipse cy="-13" rx="7" ry="15" transform="rotate(72)"/>
+   <ellipse cy="-13" rx="7" ry="15" transform="rotate(144)"/><ellipse cy="-13" rx="7" ry="15" transform="rotate(216)"/>
+   <ellipse cy="-13" rx="7" ry="15" transform="rotate(288)"/>
+  </g>
+  <circle r="6" fill="#ce8e3c"/>
+  <g fill="#8b632e"><circle cx="-3" cy="-3" r="1.2"/><circle cx="3" cy="-2" r="1.2"/><circle cx="0" cy="3" r="1.2"/></g>
+ </g>
+ <g id="fruit">
+  <circle r="57" fill="url(#orange)" stroke="#9f562b" stroke-width="2"/>
+  <circle r="55" fill="url(#peel)"/>
+  <path d="M-36-25q13-19 30-21" stroke="#ffd28c" stroke-opacity=".65" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M-8-52q8-7 17 0l-7 5Z" fill="#525738"/>
+ </g>
+ <g id="arch">
+  <path d="M0 100V39Q0 7 23 0Q46 7 46 39v61Z" fill="#84694d" stroke="#ac8359" stroke-width="3"/>
+  <path d="M7 100V40Q7 15 23 9q16 6 16 31v60Z" fill="#a88c69"/>
+  <path d="M23 14v86M8 51h30" stroke="#69563d" stroke-width="2"/>
+ </g>
+ <g id="plane" fill="#76543c" stroke="#674a37" stroke-width="1.8" stroke-linejoin="round">
+  <path d="M-63 2q27-10 81-8l40 2 15-14 10 1-5 19-16 5-54 7-54-4Z"/>
+  <path d="M-11-4 9-34l17-1-7 32 15 7-4 5-42-3Z"/>
+  <path d="M-8 10 15 30l14-1-10-22Z"/>
+  <path d="M48-4 61-24l9 1-4 22Z"/>
+  <path d="M-66-15v33" fill="none" stroke-width="3"/>
+  <path d="M-42-7q7-13 21-9l10 11Z" fill="#e6d2a5"/>
+  <path d="M-57 2h30" stroke="#d4aa70" stroke-width="2"/>
+ </g>
+ <clipPath id="racket"><ellipse cx="0" cy="-52" rx="72" ry="101"/></clipPath>
+<g id="palm">
+ <path d="M-5 0Q-9-54 1-111l8 1Q0-48 7 0Z" fill="#80613d" stroke="#624c32" stroke-width="1.5"/>
+ <g stroke="#a68050" stroke-width="2" fill="none"><path d="M-5-18l10-6m-11-9 10-7m-9-8 9-7m-8-8 9-7m-6-8 8-8m-5-9 7-7"/></g>
+ <g fill="#596344" stroke="#465335" stroke-width="1.2">
+  <path d="M5-107Q-25-151-73-131Q-40-134 5-107Z"/>
+  <path d="M5-107Q-36-130-76-103Q-41-114 5-107Z"/>
+  <path d="M5-107Q-25-111-51-79Q-26-99 5-107Z"/>
+  <path d="M5-107Q-6-154 25-165Q9-145 5-107Z"/>
+  <path d="M5-107Q29-151 68-139Q37-137 5-107Z"/>
+  <path d="M5-107Q45-132 78-105Q43-118 5-107Z"/>
+  <path d="M5-107Q38-110 58-79Q30-98 5-107Z"/>
+ </g>
+ <g stroke="#9a995c" fill="none" stroke-width="1.2"><path d="M-68-130Q-30-139 5-107M-72-104Q-35-119 5-107M-47-82 5-107M23-161Q8-141 5-107M64-138Q32-139 5-107M74-106Q40-122 5-107M54-82 5-107"/></g>
+</g></defs>
+<path d="M0 0h1000v900H0z" fill="url(#sky)"/>
+<circle cx="754" cy="169" r="76" fill="#e5a85c" opacity=".85"/>
+<g fill="none" stroke="#f8e8be" stroke-width="2" opacity=".75">
+ <path d="M38 154q53-20 110 0t117 0m-163 19q47-11 95 0t92 0M424 103q40-17 83 0t90 0M773 238q55-18 104 0t99 0"/>
+ <path d="M704 98q21-13 45-3m-80 16q27-12 50-8"/>
+</g>
+<path d="M92 217Q285 102 473 111" stroke="#f9edcc" stroke-width="4" stroke-dasharray="12 10" fill="none" opacity=".75"/>
+<use href="#plane" transform="translate(507 103) rotate(-12) scale(.85)"/>
+<use href="#plane" transform="translate(864 105) rotate(12) scale(.35)" opacity=".8"/>
+<use href="#palm" transform="translate(48 428) scale(.9)"/><use href="#palm" transform="translate(953 425) scale(.85)"/>
+<!-- Coastal Art Deco pavilion -->
+<path d="M0 386q90-30 167-10 85-30 166-8 97-35 171-9 89-25 165-6 110-37 198-9l133-9v106H0Z" fill="#82845b" opacity=".75"/>
+<path d="M0 430h1000v62H0Z" fill="#a79169"/>
+<path d="M79 330h842v113H79Z" fill="url(#stone)" stroke="#ac8257" stroke-width="2"/>
+<path d="M63 325h873v14H63zM83 344h834v5H83z" fill="#caa476" stroke="#a77e50"/>
+<path d="M345 284h309v148H345z" fill="url(#stone)" stroke="#a47a50" stroke-width="2"/>
+<path d="M329 278h341v12H329zM358 261h283v16H358zM384 245h232v16H384z" fill="#e8c994" stroke="#ad885a" stroke-width="2"/>
+<path d="M393 252h215M365 269h269M338 285h323" stroke="#fff0c3" stroke-width="2"/>
+<g>
+<use href="#arch" transform="translate(100 354) scale(.63 .78)"/>
+<use href="#arch" transform="translate(151 354) scale(.63 .78)"/>
+<use href="#arch" transform="translate(202 354) scale(.63 .78)"/>
+<use href="#arch" transform="translate(253 354) scale(.63 .78)"/>
+<use href="#arch" transform="translate(684 354) scale(.63 .78)"/>
+<use href="#arch" transform="translate(735 354) scale(.63 .78)"/>
+<use href="#arch" transform="translate(786 354) scale(.63 .78)"/>
+<use href="#arch" transform="translate(837 354) scale(.63 .78)"/>
+<use href="#arch" transform="translate(888 354) scale(.63 .78)"/>
+<use href="#arch" transform="translate(461 303) scale(1.65 1.37)"/>
+<use href="#arch" transform="translate(386 318) scale(.9 1.08)"/>
+<use href="#arch" transform="translate(572 318) scale(.9 1.08)"/>
+</g>
+<path d="M0 445h1000v17H0z" fill="#c39e71"/>
+<path d="M0 462h1000v438H0z" fill="url(#court)"/>
+<path d="M0 483Q410 464 1000 477" fill="none" stroke="#e1bc86" stroke-width="4"/>
+<!-- Court lines converge towards the pavilion -->
+<g fill="none" stroke="#f4dfb1" stroke-width="5" opacity=".9">
+ <path d="M378 493 68 900M635 493 939 900M410 493 172 900M605 493 837 900"/>
+ <path d="M304 590h404M246 669h520M171 768h665M508 495v95"/>
+</g>
+<path d="M247 665 766 665 765 723 246 723Z" fill="url(#net)" opacity=".9"/>
+<path d="M246 665h521" stroke="#f1d9a8" stroke-width="5"/>
+<path d="M244 655v92m524-92v92" stroke="#5a4933" stroke-width="7"/>
+<!-- A vintage wooden racquet, woven strings and wrapped grip -->
+<g transform="translate(174 740) rotate(-32)">
+ <ellipse cx="8" cy="-41" rx="83" ry="112" fill="#53351f" opacity=".3" filter="url(#shadow)"/>
+ <path d="M-25 43Q-12 91-8 146H8Q12 91 25 43L14 46Q0 77 0 105Q0 77-14 46Z" fill="url(#wood)" stroke="#69432b" stroke-width="3"/>
+ <ellipse cy="-52" rx="72" ry="101" fill="url(#strings)" stroke="url(#wood)" stroke-width="13"/>
+ <ellipse cy="-52" rx="64" ry="93" fill="none" stroke="#edc68c" stroke-width="2"/>
+ <path d="M-9 127h18l4 78q-13 10-26 0Z" fill="#68462e" stroke="#452d20" stroke-width="2"/>
+ <g stroke="#c3935f" stroke-width="2" opacity=".8">
+<path d="M-10 130l20 9"/>
+<path d="M-10 138l20 9"/>
+<path d="M-10 146l20 9"/>
+<path d="M-10 154l20 9"/>
+<path d="M-10 162l20 9"/>
+<path d="M-10 170l20 9"/>
+<path d="M-10 178l20 9"/>
+<path d="M-10 186l20 9"/>
+<path d="M-10 194l20 9"/>
+</g>
+</g>
+<!-- Citrus branches and blossom -->
+<g fill="none" stroke="#59432d" stroke-linecap="round">
+ <path d="M1010 907Q910 798 836 688Q790 618 744 571M944 824Q890 706 916 596M896 764Q823 742 743 730" stroke-width="12"/>
+ <path d="M1010 907Q910 798 836 688Q790 618 744 571M944 824Q890 706 916 596" stroke="#9b7447" stroke-width="3"/>
+</g>
+<use href="#leaflet" transform="translate(748 583) rotate(-110) scale(1)"/>
+<use href="#leaflet" transform="translate(760 610) rotate(185) scale(1.25)"/>
+<use href="#leaflet" transform="translate(782 632) rotate(-40) scale(1.15)"/>
+<use href="#leaflet" transform="translate(805 670) rotate(175) scale(1.3)"/>
+<use href="#leaflet" transform="translate(827 690) rotate(-35) scale(1.15)"/>
+<use href="#leaflet" transform="translate(851 725) rotate(195) scale(1.5)"/>
+<use href="#leaflet" transform="translate(882 761) rotate(-38) scale(1.3)"/>
+<use href="#leaflet" transform="translate(916 804) rotate(190) scale(1.25)"/>
+<use href="#leaflet" transform="translate(952 839) rotate(-20) scale(1.6)"/>
+<use href="#leaflet" transform="translate(922 620) rotate(-105) scale(1.1)"/>
+<use href="#leaflet" transform="translate(910 658) rotate(15) scale(1.25)"/>
+<use href="#leaflet" transform="translate(905 699) rotate(-115) scale(1.15)"/>
+<use href="#leaflet" transform="translate(755 730) rotate(200) scale(1.15)"/>
+<use href="#leaflet" transform="translate(795 739) rotate(160) scale(1.2)"/>
+<use href="#leaflet" transform="translate(854 758) rotate(205) scale(1.1)"/>
+<use href="#leaflet" transform="translate(972 868) rotate(-65) scale(1.5)"/>
+<use href="#fruit" transform="translate(839 700) scale(.92)"/>
+<use href="#fruit" transform="translate(930 758) scale(1.15)"/>
+<use href="#fruit" transform="translate(870 815) scale(.83)"/>
+<use href="#blossom" transform="translate(752 590) rotate(12) scale(0.8)"/>
+<use href="#blossom" transform="translate(774 610) rotate(45) scale(0.65)"/>
+<use href="#blossom" transform="translate(799 642) rotate(0) scale(0.75)"/>
+<use href="#blossom" transform="translate(916 607) rotate(30) scale(0.72)"/>
+<use href="#blossom" transform="translate(895 644) rotate(18) scale(0.65)"/>
+<use href="#blossom" transform="translate(760 729) rotate(-10) scale(0.7)"/>
+<use href="#blossom" transform="translate(813 752) rotate(33) scale(0.7)"/>
+<use href="#blossom" transform="translate(954 823) rotate(15) scale(0.8)"/>
+<use href="#blossom" transform="translate(983 856) rotate(-25) scale(0.65)"/>
+<g opacity=".95">
+ <path d="M-12 6Q34 42 76 96t72 73" stroke="#674b31" stroke-width="5" fill="none"/>
+ <use href="#leaflet" transform="translate(29 38) rotate(65) scale(.8)"/>
+ <use href="#leaflet" transform="translate(54 69) rotate(5) scale(.85)"/>
+ <use href="#leaflet" transform="translate(85 104) rotate(80) scale(.8)"/>
+ <use href="#leaflet" transform="translate(112 139) rotate(10) scale(.72)"/>
+ <use href="#blossom" transform="translate(48 62) scale(.65)"/>
+ <use href="#blossom" transform="translate(88 110) scale(.6)"/>
+ <use href="#blossom" transform="translate(126 150) scale(.55)"/>
+ <use href="#blossom" transform="translate(57 826) scale(.7)"/>
+ <use href="#blossom" transform="translate(82 849) scale(.55)"/>
+</g>
+<!-- Fine engraved border -->
+<g fill="none" stroke="#805b38">
+ <path d="M14 14h972v872H14z" stroke-width="3"/>
+ <path d="M22 22h956v856H22z" stroke-width="1.5"/>
+ <path d="M32 97V33h64M968 97V33h-64M32 803v64h64M968 803v64h-64" stroke-width="2"/>
+ <path d="M35 72q0-37 38-37m-31 34q2-24 26-26M965 72q0-37-38-37m31 34q-2-24-26-26M35 828q0 37 38 37m-31-34q2 24 26 26M965 828q0 37-38 37m31-34q-2 24-26 26" stroke-width="2"/>
+</g>
+<path d="M0 0h1000v900H0z" filter="url(#grain)" opacity=".065"/>
+</svg>

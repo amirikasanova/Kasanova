@@ -1,0 +1,201 @@
+/* The contact page keeps its original gold wallpaper. */
+.theme-home .wallpaper {
+  background: #60402e url("atelier.svg") center / cover no-repeat;
+}
+.theme-home .wall-pattern, .theme-home .wall-panels,
+.theme-about .wall-pattern, .theme-about .wall-panels { display: none; }
+.theme-home .wall-light {
+  background: radial-gradient(ellipse at var(--light-x) var(--light-y), #f9cf9166, transparent 60%);
+}
+.theme-home .wall-shade { opacity: .12; }
+.theme-home .header, .theme-about .header, .theme-fashion .header, .theme-interior .header {
+  box-shadow: 0 8px 28px #3d241b38, inset 0 0 0 1px #e4d4b9;
+}
+.theme-home .home-hero { grid-template-columns: .9fr 1.1fr; align-items: center; gap: clamp(22px, 5vw, 90px); }
+.theme-home .home-copy {
+  min-height: 55vh;
+  background: #fffdf7f5;
+  border: 1px solid #fff;
+  box-shadow: 0 16px 50px #3d241b50, inset 0 0 0 1px #d9be94;
+}
+.theme-home .home-copy h1 { font-size: clamp(4.5rem, 8.5vw, 10rem); }
+.theme-home .home-photo {
+  padding: 12px;
+  transform: rotate(1.2deg);
+  box-shadow: 0 18px 42px #35201366;
+}
+.theme-home .home-photo img { height: clamp(420px, 69vh, 850px); object-position: center 12%; }
+.theme-home .hero-foot { transform: translateY(5px); }
+.theme-home .home-collection { padding-top: 35px; }
+.theme-home .collection-card { transition: transform .35s ease, box-shadow .35s ease; }
+.theme-home .collection-card:hover { transform: translateY(-6px); box-shadow: 0 18px 35px #35201355; }
+
+.theme-about .wallpaper {
+  background: linear-gradient(125deg, #42212c, #693744 38%, #482331 72%, #321b27);
+}
+.theme-about .wall-grain {
+  background: url("arches.svg") center top / 360px 450px repeat;
+  opacity: .35;
+  mix-blend-mode: normal;
+}
+.theme-about .about-intro { align-items: center; gap: clamp(22px, 5vw, 80px); padding: 0; }
+.theme-about .about-intro > div { min-height: 420px; }
+.theme-about .about-photo {
+  border-radius: 48% 48% 2px 2px;
+  padding: 16px;
+}
+.theme-about .about-photo img {
+  border-radius: 48% 48% 0 0;
+  height: clamp(440px, 66vh, 740px);
+  object-position: center 15%;
+}
+.theme-about .essay { box-shadow: 0 12px 35px #2c132b44, inset 0 0 0 1px #e4d4b9; }
+
+.theme-fashion .wallpaper {
+  background: linear-gradient(120deg, #3a2117, #74462b 45%, #422519 85%);
+}
+.theme-fashion .wall-pattern {
+  display: block;
+  background: url("baroque.svg") repeat;
+  background-size: 420px 490px;
+  background-position: var(--pattern-x) var(--pattern-y);
+  opacity: .78;
+  mask-image: radial-gradient(ellipse at 50% 45%, #0009, #000 85%);
+}
+.theme-fashion .wall-panels { display: none; }
+.theme-fashion .wall-light {
+  background: radial-gradient(ellipse at var(--light-x) var(--light-y), #d59a5155, transparent 55%);
+}
+.theme-interior .wallpaper {
+  background: linear-gradient(110deg, #8e7459, #d8c4a2 45%, #a38765);
+}
+.theme-interior .wall-pattern {
+  background: url("panelling.svg") center top / 420px 560px repeat;
+  opacity: .6;
+  animation: none;
+  mask-image: none;
+}
+.theme-interior .wall-panels { display: none; }
+
+.visual-tour { position: relative; }
+.tour-stage { display: none; }
+.tour-step { position: relative; margin: 24px 5%; }
+.fallback-photo { width: 100%; height: auto; }
+.scene-card {
+  background: #fffdf7;
+  color: #38271e;
+  border: 1px solid #fff;
+  box-shadow: 0 10px 35px #1e140c55, inset 0 0 0 1px #dfc9a4;
+  padding: clamp(20px, 2.8vw, 40px);
+}
+.scene-card h2 { font-size: clamp(2.2rem, 4.4vw, 5rem); margin: 10px 0 12px; }
+.scene-description { color: #665044; font-size: clamp(.93rem, 1.3vw, 1.15rem); line-height: 1.55; }
+.scene-notes { margin-top: 14px; border-top: 1px solid #dbc69f; padding-top: 12px; }
+.scene-notes summary { cursor: pointer; color: #805326; font-size: .78rem; letter-spacing: .09em; text-transform: uppercase; }
+.scene-notes > div { max-height: 28vh; overflow: auto; padding: 12px 5px 0 0; }
+.scene-notes h3 { font-size: 1.45rem; margin-bottom: 8px; }
+.scene-notes p { font-size: .9rem; color: #665044; line-height: 1.55; margin-bottom: 8px; }
+
+.tour-ready .tour-stage {
+  display: block;
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
+  isolation: isolate;
+  background: #36241c;
+}
+.tour-stage::before {
+  content: "";
+  position: absolute;
+  inset: -25px;
+  background: var(--scene-backdrop) center / cover no-repeat;
+  filter: blur(24px) brightness(.65);
+}
+.tour-images { position: absolute; inset: 0; overflow: hidden; }
+.tour-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0;
+  will-change: opacity, transform;
+}
+.tour-image.portrait { object-fit: contain; }
+.tour-image:first-child { opacity: 1; }
+.tour-vignette {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, #23170d55, transparent 45%), linear-gradient(90deg, #21150d22, transparent 18%, transparent 82%, #21150d22);
+  pointer-events: none;
+}
+.theme-fashion .tour-ready .tour-stage {
+  margin: 0 5%;
+  box-shadow: 0 0 25px #2c180b88;
+}
+.theme-fashion .tour-stage::after, .theme-interior .tour-stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid #dfc18a99;
+  pointer-events: none;
+}
+.theme-interior .tour-stage::after { border: 7px solid #fff8e8; }
+.runway-glint {
+  position: absolute;
+  pointer-events: none;
+  bottom: 0;
+  left: 18%;
+  width: 64%;
+  height: 34%;
+  clip-path: polygon(48% 0, 52% 0, 100% 100%, 0 100%);
+  background: repeating-linear-gradient(0deg, transparent 0 16px, #ffdf9c26 17px 18px, transparent 20px 40px);
+  background-position: 0 var(--glint-shift, 0%);
+  opacity: .6;
+  mix-blend-mode: screen;
+}
+.tour-progress { position: absolute; top: 0; left: 0; right: 0; height: 3px; background: #f8e6ba55; }
+.tour-progress span { display: block; width: var(--tour-progress, 0%); height: 100%; background: #f8d69b; }
+.tour-ready .tour-steps { position: relative; margin-top: -100svh; pointer-events: none; }
+.tour-ready .tour-step {
+  min-height: 100svh;
+  margin: 0;
+  padding: clamp(20px, 4vw, 65px) 7%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+}
+.tour-ready .tour-step:nth-child(3n + 2) { justify-content: flex-end; }
+.tour-ready .scene-card { width: min(440px, 100%); pointer-events: auto; }
+.tour-ready .fallback-photo { display: none; }
+.tour-end { margin: 25px 5.5%; }
+@media (max-width: 700px) {
+  .theme-home .home-hero, .theme-about .about-intro { grid-template-columns: 1fr; }
+  .theme-home .home-copy { min-height: auto; }
+  .theme-home .home-photo { transform: none; }
+  .theme-home .home-photo img, .theme-about .about-photo img { height: 420px; }
+  .theme-about .about-intro > div { min-height: auto; }
+  .theme-fashion .tour-ready .tour-stage { margin: 0 3%; }
+  .tour-ready .tour-step { padding: 18px 5%; }
+  .tour-ready .scene-card { padding: 17px 20px; }
+  .scene-card h2 { font-size: clamp(2rem, 9vw, 3.2rem); }
+  .scene-notes > div { max-height: 20vh; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .theme-home .collection-card { transition: none; }
+  .tour-image { will-change: auto; }
+  .runway-glint { display: none; }
+}
+.runway-glint {
+  background-size: 100% 40px;
+  animation: runway-flow 2.8s linear infinite;
+}
+@keyframes runway-flow {
+  from { background-position: 0 0; }
+  to { background-position: 0 40px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .runway-glint { animation: none; }
+}

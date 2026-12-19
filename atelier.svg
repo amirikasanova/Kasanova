@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#462b24"/><stop offset=".22" stop-color="#a47550"/><stop offset=".45" stop-color="#58372d"/><stop offset=".7" stop-color="#b78c64"/><stop offset="1" stop-color="#4a2d26"/></linearGradient>
+ <linearGradient id="fold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#271b18" stop-opacity=".65"/><stop offset=".36" stop-color="#d2a478" stop-opacity=".45"/><stop offset=".7" stop-color="#80523c" stop-opacity=".1"/><stop offset="1" stop-color="#2e201b" stop-opacity=".55"/></linearGradient>
+ <pattern id="weave" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0h4M0 0v4" stroke="#f4cb98" stroke-opacity=".1" stroke-width=".6"/></pattern>
+ <path id="drape" d="M0-30C-160 210 160 540-40 1050H175C370 540 70 210 215-30Z" fill="url(#fold)"/>
+</defs>
+<path d="M0 0h1600v1000H0z" fill="url(#silk)"/>
+<use href="#drape" x="-160"/><use href="#drape" x="30"/><use href="#drape" x="220"/><use href="#drape" x="410"/><use href="#drape" x="600"/><use href="#drape" x="790"/><use href="#drape" x="980"/><use href="#drape" x="1170"/><use href="#drape" x="1360"/><use href="#drape" x="1550"/>
+<path d="M0 0h1600v1000H0z" fill="url(#weave)"/>
+</svg>

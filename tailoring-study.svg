@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" role="img" aria-label="Illustrated tailoring study of a double-breasted jacket">
+<defs>
+ <radialGradient id="paper" cx="45%" cy="30%" r="75%"><stop stop-color="#794555"/><stop offset="1" stop-color="#351e2a"/></radialGradient>
+ <linearGradient id="cloth" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9b6b70"/><stop offset=".25" stop-color="#573543"/><stop offset=".5" stop-color="#785260"/><stop offset=".76" stop-color="#432a39"/><stop offset="1" stop-color="#82555e"/></linearGradient>
+ <linearGradient id="lapel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b18182"/><stop offset=".28" stop-color="#754657"/><stop offset=".55" stop-color="#3b2635"/><stop offset=".8" stop-color="#895662"/><stop offset="1" stop-color="#4d2d3b"/></linearGradient>
+ <pattern id="thread" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0l5 5M-2 3l4 4M3-2l4 4" stroke="#edc9aa" stroke-opacity=".16" stroke-width=".65"/></pattern>
+ <filter id="shadow"><feGaussianBlur stdDeviation="14"/></filter>
+ <path id="coat" d="M322 139Q278 155 204 182L148 229Q127 280 112 379L70 684Q104 703 162 695L216 458Q216 568 189 736Q257 769 379 752L400 719 421 752Q543 769 611 736Q584 568 584 458L638 695Q696 703 730 684L688 379Q673 280 652 229L596 182Q522 155 478 139Q400 172 322 139Z"/>
+</defs>
+<path d="M0 0h800v900H0z" fill="url(#paper)"/>
+<g stroke="#d9b385" stroke-opacity=".22" fill="none" stroke-width="1">
+ <path d="M50 70h700v755H50zM58 78h684v739H58zM400 82v730M84 230h632M84 695h632"/>
+ <path d="M80 160h32m-16-16v32m592-16h32m-16-16v32M80 760h32m-16-16v32m592-16h32m-16-16v32"/>
+</g>
+<ellipse cx="403" cy="785" rx="275" ry="24" fill="#160e18" opacity=".55" filter="url(#shadow)"/>
+<use href="#coat" transform="translate(7 10)" fill="#271522" opacity=".8"/>
+<use href="#coat" fill="url(#cloth)" stroke="#d4a994" stroke-width="2"/>
+<use href="#coat" fill="url(#thread)"/>
+<path d="M322 139Q400 172 478 139L451 264 400 338 349 264Z" fill="#332130"/>
+<path d="M322 139 278 163 237 248 279 257 260 292 400 434 350 267Z" fill="url(#lapel)" stroke="#c59483" stroke-width="2"/>
+<path d="M478 139 522 163 563 248 521 257 540 292 400 434 450 267Z" fill="url(#lapel)" stroke="#c59483" stroke-width="2"/>
+<g fill="none" stroke="#d8a899" stroke-opacity=".7" stroke-width="1.5">
+ <path d="M204 182q38 100 12 276M596 182q-38 100-12 276M148 229q40 16 68 229M652 229q-40 16-68 229"/>
+ <path d="M322 151l-28 103-20 38 111 117M478 151l28 103 20 38-111 117"/>
+ <path d="M227 504q32 74 17 220M573 504q-32 74-17 220M381 449l-12 259M419 449l12 259"/>
+ <path d="M83 658q40 19 83 13M717 658q-40 19-83 13"/>
+</g>
+<g fill="url(#lapel)" stroke="#d2a492" stroke-width="1.5">
+ <path d="M242 538l103 10-2 16-103-9Z"/><path d="M558 538l-103 10 2 16 103-9Z"/>
+ <path d="M478 320l65-9 1 10-66 9Z"/>
+</g>
+<g fill="#c69665" stroke="#432c32" stroke-width="2">
+ <circle cx="342" cy="432" r="9"/><circle cx="458" cy="432" r="9"/>
+ <circle cx="342" cy="493" r="9"/><circle cx="458" cy="493" r="9"/>
+ <circle cx="342" cy="554" r="9"/><circle cx="458" cy="554" r="9"/>
+</g>
+<g fill="none" stroke="#ebc3a6" stroke-opacity=".55" stroke-width="1" stroke-dasharray="4 5">
+ <path d="M198 740q77 32 179 15M602 740q-77 32-179 15M285 171l-39 69M515 171l39 69"/>
+ <path d="M128 348 90 635M672 348l38 287"/>
+</g>
+</svg>

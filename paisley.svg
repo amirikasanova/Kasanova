@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="380" viewBox="0 0 320 380">
+<defs>
+ <g id="boteh" stroke="#65391f" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M79 154C36 145 22 110 36 76 47 49 77 43 91 24 102 9 99 3 96 0 124 9 140 33 133 59 128 79 110 91 112 109 113 119 122 124 131 119 122 145 104 159 79 154Z" fill="#87532a" fill-opacity=".22" stroke-width="2.2"/>
+  <path d="M80 146C46 138 35 109 45 82 55 57 83 49 99 28 106 19 109 13 107 9 130 26 132 42 123 62 116 79 101 92 104 110 106 125 114 130 121 128 112 143 98 150 80 146Z" fill="none" stroke-width="1.2"/>
+  <path d="M78 133C57 128 47 109 54 88 60 71 82 62 98 46 106 38 111 29 113 24 122 40 117 55 106 70 94 87 90 105 96 119 99 128 104 132 108 134 99 139 89 138 78 133Z" fill="none" stroke-width="1.6"/>
+  <path d="M76 119C60 113 57 101 64 87 71 75 86 71 99 56 94 72 80 84 80 99 80 110 86 119 93 126Z" fill="none" stroke-width="1.2"/>
+  <path d="M75 110Q67 99 76 89Q85 80 91 72M72 102l8 3m-6-10 8 3m-3-10 6 2m-1-10 5 1" fill="none" stroke-width="1.3"/>
+  <g fill="#65391f" stroke="none">
+   <circle cx="50" cy="116" r="1.6"/><circle cx="56" cy="126" r="1.6"/><circle cx="65" cy="134" r="1.6"/><circle cx="76" cy="140" r="1.6"/><circle cx="88" cy="143" r="1.6"/><circle cx="100" cy="142" r="1.6"/>
+  </g>
+  <path d="M49 95q-8-5-9-11m13 3q-8-6-8-13m13 5q-7-7-6-13m13 5q-6-8-4-14m13 5q-5-8-2-14m13 5q-3-7 1-13" fill="none" stroke-width="1.2"/>
+ </g>
+ <g id="flower" stroke="#65391f" fill="none" stroke-width="1.2">
+  <circle r="3"/><path d="M0-4C-7-12-4-18 0-13 4-18 7-12 0-4ZM4-2C9-11 15-10 13-5 19-3 15 3 4-2ZM4 3C15 2 18 7 12 9 12 15 6 14 4 3ZM0 4C7 12 4 18 0 13-4 18-7 12 0 4ZM-4 3C-15 2-18 7-12 9-12 15-6 14-4 3ZM-4-2C-9-11-15-10-13-5-19-3-15 3-4-2Z"/>
+ </g>
+</defs>
+<use href="#boteh" transform="translate(20 12) rotate(-15 80 80)"/>
+<use href="#boteh" transform="translate(184 205) rotate(165 75 78)"/>
+<use href="#flower" transform="translate(223 78) scale(1.25)"/>
+<use href="#flower" transform="translate(63 268) scale(1.25)"/>
+<use href="#flower" transform="translate(152 188) scale(.65)"/>
+<path d="M151 116q20 12 18 38m-18-22q10 0 16 9m-11-22q3 10 12 14M92 302q12 17 35 18m-27-11q4 10 14 12m-23-20q11 2 16 12" fill="none" stroke="#65391f" stroke-width="1.3" stroke-linecap="round"/>
+</svg>

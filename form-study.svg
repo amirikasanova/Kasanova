@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Abstract gold ribbon sculpture in a plum gallery">
+<defs>
+ <radialGradient id="room" cx="44%" cy="29%" r="75%"><stop stop-color="#88555a"/><stop offset=".42" stop-color="#4c2735"/><stop offset="1" stop-color="#1e1321"/></radialGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#5d301d"/><stop offset=".12" stop-color="#d49c54"/><stop offset=".23" stop-color="#fff0af"/><stop offset=".31" stop-color="#ac6d30"/><stop offset=".43" stop-color="#60391d"/><stop offset=".54" stop-color="#e6b975"/><stop offset=".62" stop-color="#fff3c2"/><stop offset=".72" stop-color="#c68b43"/><stop offset=".88" stop-color="#734020"/><stop offset="1" stop-color="#e4b46c"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1=".1" x2="1" y2=".9"><stop stop-color="#ffefb6"/><stop offset=".3" stop-color="#a3662f"/><stop offset=".55" stop-color="#fbd994"/><stop offset="1" stop-color="#6b3921"/></linearGradient>
+ <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b99b8c"/><stop offset=".5" stop-color="#715561"/><stop offset="1" stop-color="#3d2835"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="16"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/></filter>
+ <clipPath id="ribbon"><path d="M170 540C120 408 229 196 422 157 588 123 749 211 739 350 732 449 620 502 512 476 417 453 353 372 377 299 400 231 501 222 559 275 512 249 458 270 450 313 441 363 487 405 549 416 625 431 679 390 674 328 667 239 559 191 445 214 302 244 211 403 228 526 242 630 350 674 449 618 394 703 218 672 170 540Z"/></clipPath>
+</defs>
+<path fill="url(#room)" d="M0 0h900v900H0z"/>
+<path d="M0 690h900" stroke="#bd8b79" stroke-opacity=".35" stroke-width="2"/>
+<ellipse cx="460" cy="784" rx="302" ry="50" fill="#160d16" opacity=".6" filter="url(#blur)"/>
+<path d="M195 671 610 643 753 700 341 745Z" fill="#d6b9a0"/>
+<path d="M195 671 341 745 341 818 195 740Z" fill="#6e515b"/>
+<path d="M341 745 753 700 753 771 341 818Z" fill="url(#stone)"/>
+<path d="M195 671 341 745 753 700" stroke="#f1d7ae" stroke-opacity=".6" fill="none"/>
+<ellipse cx="421" cy="656" rx="180" ry="24" fill="#36202b" opacity=".65" filter="url(#blur)"/>
+<path d="M170 540C120 408 229 196 422 157 588 123 749 211 739 350 732 449 620 502 512 476 417 453 353 372 377 299 400 231 501 222 559 275 512 249 458 270 450 313 441 363 487 405 549 416 625 431 679 390 674 328 667 239 559 191 445 214 302 244 211 403 228 526 242 630 350 674 449 618 394 703 218 672 170 540Z" fill="url(#gold)" stroke="url(#edge)" stroke-width="5"/>
+<g clip-path="url(#ribbon)" fill="none" stroke="#ffe8a6" stroke-opacity=".23" stroke-width="1">
+<path d="M135 565 C105 415 220 175 421 145 S755 211 745 350 S620 510 510 480"/>
+<path d="M138 565 C108 415 223 177 423 147 S753 214 743 352 S618 508 508 478"/>
+<path d="M141 565 C111 415 226 179 425 149 S751 217 741 354 S616 506 506 476"/>
+<path d="M144 565 C114 415 229 181 427 151 S749 220 739 356 S614 504 504 474"/>
+<path d="M147 565 C117 415 232 183 429 153 S747 223 737 358 S612 502 502 472"/>
+<path d="M150 565 C120 415 235 185 431 155 S745 226 735 360 S610 500 500 470"/>
+<path d="M153 565 C123 415 238 187 433 157 S743 229 733 362 S608 498 498 468"/>
+<path d="M156 565 C126 415 241 189 435 159 S741 232 731 364 S606 496 496 466"/>
+<path d="M159 565 C129 415 244 191 437 161 S739 235 729 366 S604 494 494 464"/>
+<path d="M162 565 C132 415 247 193 439 163 S737 238 727 368 S602 492 492 462"/>
+<path d="M165 565 C135 415 250 195 441 165 S735 241 725 370 S600 490 490 460"/>
+<path d="M168 565 C138 415 253 197 443 167 S733 244 723 372 S598 488 488 458"/>
+<path d="M171 565 C141 415 256 199 445 169 S731 247 721 374 S596 486 486 456"/>
+<path d="M174 565 C144 415 259 201 447 171 S729 250 719 376 S594 484 484 454"/>
+<path d="M177 565 C147 415 262 203 449 173 S727 253 717 378 S592 482 482 452"/>
+<path d="M180 565 C150 415 265 205 451 175 S725 256 715 380 S590 480 480 450"/>
+<path d="M183 565 C153 415 268 207 453 177 S723 259 713 382 S588 478 478 448"/>
+<path d="M186 565 C156 415 271 209 455 179 S721 262 711 384 S586 476 476 446"/>
+<path d="M189 565 C159 415 274 211 457 181 S719 265 709 386 S584 474 474 444"/>
+<path d="M192 565 C162 415 277 213 459 183 S717 268 707 388 S582 472 472 442"/>
+<path d="M195 565 C165 415 280 215 461 185 S715 271 705 390 S580 470 470 440"/>
+<path d="M198 565 C168 415 283 217 463 187 S713 274 703 392 S578 468 468 438"/>
+</g>
+<path d="M236 586C297 556 374 506 444 427 511 351 554 295 557 244 581 315 536 412 478 491 416 575 348 635 287 658Z" fill="url(#gold)" stroke="url(#edge)" stroke-width="4"/>
+<path d="M249 593C321 557 400 491 459 417 505 360 535 309 548 273M269 623C351 578 420 507 479 428 517 377 539 326 550 285M284 643C365 590 435 517 490 440 522 391 541 346 550 309" stroke="#fff0b1" stroke-opacity=".45" fill="none" stroke-width="1.4"/>
+<path d="M0 0h900v900H0z" filter="url(#grain)" opacity=".045"/>
+</svg>
