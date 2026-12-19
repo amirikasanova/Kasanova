@@ -1,0 +1,111 @@
+/* Cream editorial composition and scroll-controlled photographic cinema. */
+:root {
+ --wall:#eee3d1; --paper:#f6eddf; --ink:#34271f; --muted:#604d3d;
+ --gold:#795737; --rule:#c9b597;
+ --serif:"Bodoni 72","Bodoni MT",Didot,"Times New Roman",serif;
+}
+html,body {background:#eee3d1;color:var(--ink)}
+body {overflow-x:clip}
+.wallpaper,.theme-home .wallpaper,.theme-about .wallpaper,.theme-fashion .wallpaper,.theme-interior .wallpaper {
+ background:radial-gradient(ellipse at 16% 0%,#fff5e5 0%,transparent 55%),
+ linear-gradient(145deg,#f3e8d6,#e9d8bd 65%,#f0e3cd);
+}
+.wallpaper .wall-pattern,.wallpaper .wall-panels,.wallpaper .wall-shade {display:none!important}
+.wallpaper .wall-grain {display:block;background:url("grain.svg") repeat;opacity:.10;mix-blend-mode:multiply}
+.wallpaper .wall-light {background:radial-gradient(ellipse at 20% 10%,#fff6e866,transparent 58%)}
+.header,.theme-home .header,.theme-about .header,.theme-fashion .header,.theme-interior .header {
+ margin:0;padding:20px 5.5%;min-height:76px;background:#f3e8d8e8;
+ border:0;border-bottom:1px solid #c7b29688;box-shadow:none;backdrop-filter:blur(12px);
+}
+.wordmark {font-size:clamp(1.15rem,2vw,1.65rem);letter-spacing:.06em}
+nav a {color:#514031;font-size:.76rem}
+nav a[aria-current=page] {border-bottom:1px solid #92704c}
+.header,.header nav {position:relative;z-index:3}
+footer,.text-frame,.essay,.annotated,.story-images figure,.collection-card,
+.home-photo,.hero-image,.about-photo,.contact-page,.practice-intro,.practice-copy,
+.practice-cta,.study,.hero-main,.availability-letter,.availability-art,.availability-note,
+.page-links,.collection-heading,.theme-home .home-copy,.theme-home .home-photo {
+ background:transparent;border:0;box-shadow:none;
+}
+.cinema-runway {height:155vh;position:relative}
+.cinema-runway > section {position:sticky;top:0;min-height:95vh;align-content:center}
+.home-hero,.theme-home .home-hero {
+ grid-template-columns:minmax(0,1fr) minmax(0,.82fr);gap:clamp(26px,6vw,100px);
+ margin:0 5.5%;padding:clamp(25px,5vh,70px) 0;align-items:center;
+}
+.home-copy,.theme-home .home-copy {grid-column:1;grid-row:1;padding:0;min-height:0}
+.home-copy h1,.theme-home .home-copy h1 {font-size:clamp(4.3rem,9.5vw,11rem);line-height:.86;margin:24px 0}
+.home-photo,.theme-home .home-photo {grid-column:2;grid-row:1;max-width:620px;width:100%;padding:0;transform:none;justify-self:end}
+.hero-foot,.theme-home .hero-foot {grid-column:1/-1;background:transparent;border:0;border-top:1px solid var(--rule);box-shadow:none;transform:none;padding:14px 0}
+.scrub-media {position:relative;overflow:hidden;background:#dbc8ad;aspect-ratio:9/10;isolation:isolate}
+.scrub-media video {display:block;width:100%;height:100%;object-fit:cover}
+.home-photo .scrub-media {border-radius:48% 48% 2px 2px;box-shadow:0 20px 45px #62452e35}
+.home-photo figcaption,.about-photo figcaption,.hero-main figcaption,.citrus-stage figcaption {
+ display:block;padding:10px 0;color:var(--muted);font:500 .69rem/1.4 var(--sans);
+ letter-spacing:.08em;text-transform:uppercase;
+}
+.practice-hero,.about-intro,.availability-hero {margin:0 5.5%;gap:clamp(24px,6vw,95px);align-items:center}
+.practice-hero {padding:25px 0;grid-template-columns:minmax(0,.9fr) minmax(0,1fr)}
+.practice-intro,.practice-copy,.practice-cta,.availability-letter,.about-intro > div {padding:clamp(12px,2vw,32px) 0;border:0}
+.hero-art,.hero-main,.about-photo,.home-photo,.availability-art {padding:0;transform:none}
+.hero-art {padding:0}
+.hero-main img,.about-photo img {width:100%;height:auto}
+.hero-main .scrub-media,.about-photo .scrub-media {max-height:74vh}
+.hero-art .hero-inset {position:absolute;left:-8%;bottom:8%;width:25%;background:#eee1ce;padding:5px;transform:rotate(-3deg)}
+.hero-art .hero-inset img {height:auto}
+.horse-hero {width:100%;max-width:660px;justify-self:end}
+.horse-hero .scrub-media {border-radius:48% 48% 2px 2px;box-shadow:0 20px 40px #59432d30}
+.horse-hero video {object-position:center center}
+.citrus-stage {min-height:0;aspect-ratio:auto;overflow:visible;background:transparent}
+.citrus-stage .scrub-media {border-radius:48% 48% 2px 2px;max-height:74vh}
+.availability-letter {text-align:left}
+.availability-letter::before {display:none}
+.availability-seal {margin:0 0 18px}
+.availability-art {width:100%}
+.availability-hero {padding:20px 0}
+.availability-page {padding:0}
+.practice-body {margin-top:clamp(40px,7vw,110px)}
+.practice-row {gap:clamp(28px,7vw,120px)}
+.study,.hero-main,.practice-copy,.essay,.collection-card,.availability-note {box-shadow:none}
+.practice-cta,.essay,.availability-note {border-top:1px solid var(--rule)}
+.home-collection {padding-top:clamp(35px,6vw,95px)}
+.collection-heading {padding:0}
+.collection-card {padding:0}
+.collection-card img,.practice-row .study img {transition:filter .35s ease}
+.collection-card:hover img,.study:hover img {filter:brightness(1.04)}
+.action,.button {background:transparent;border:1px solid #96734d}
+.action:hover,.button:hover {background:#e6d4b8}
+footer {margin:30px 5.5% 0;padding:22px 0;border-top:1px solid var(--rule)}
+@media(max-width:760px) {
+ .cinema-runway {height:auto}
+ .cinema-runway > section {position:relative;top:auto;min-height:0}
+ .home-hero,.theme-home .home-hero,.practice-hero,.about-intro,.availability-hero {grid-template-columns:1fr;margin:0 5.5%;gap:22px;padding:32px 0}
+ .home-copy,.theme-home .home-copy {grid-column:1;grid-row:1}
+ .home-photo,.theme-home .home-photo {grid-column:1;grid-row:2;max-width:none}
+ .home-copy h1,.theme-home .home-copy h1 {font-size:clamp(4rem,17vw,7rem)}
+ .scrub-media {max-height:68vh!important}
+ .hero-art .hero-inset {left:0}
+ .header,.theme-home .header,.theme-about .header,.theme-fashion .header,.theme-interior .header {padding:14px 5.5%;gap:8px}
+}
+@media(prefers-reduced-motion:reduce) {
+ .cinema-runway {height:auto}
+ .cinema-runway > section {position:relative;top:auto;min-height:0}
+ * {scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+/* Keep captions outside the image and preserve the entire sculpture. */
+.citrus-stage figcaption {position:static;left:auto;bottom:auto;font-size:.69rem!important}
+.citrus-stage .scrub-media {height:auto;aspect-ratio:9/10}
+.horse-hero .scrub-media {aspect-ratio:9/10}
+.about-photo {max-width:620px;justify-self:end;width:100%}
+.about-photo .scrub-media {border-radius:48% 48% 2px 2px}
+@supports (animation-timeline: view()) {
+ @media (prefers-reduced-motion:no-preference) {
+  .practice-row .study img,.story-images img,.collection-card img {
+   animation:gallery-focus linear both;
+   animation-timeline:view();
+   animation-range:entry 0% exit 100%;
+  }
+  @keyframes gallery-focus {from{transform:scale(.985)} to{transform:scale(1.025)}}
+ }
+}
+.practice-row .study,.story-images figure,.collection-card {overflow:hidden}
