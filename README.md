@@ -1,21 +1,32 @@
-# Amiri Kasanova
+# KASANOVA portfolio
 
-Open index.html to preview the portfolio. Fashion and Interior Design present Amiri’s tailoring and creative direction practices. Each page links to the project enquiry form.
+A static GitHub Pages portfolio with separate Home, About, Fashion, Interior Design and Contact pages.
 
-## Contact
+## Preview
 
-Set CONTACT_EMAIL in site.js to the business email address. The form prepares a message in the visitor’s email application. A connected form service is needed for direct online submissions.
+For a local preview, serve this folder with a local HTTP server (for example, run `python3 -m http.server 8000` in this folder and open http://localhost:8000). The 3D module requires HTTP or HTTPS.
 
-## Publishing
+## Publishing to the existing repository
 
-Upload the website files to the repository and connect it to a hosting service. Connect the chosen domain through the hosting provider.
+1. Unzip the website archive.
+2. Open the Kasanova repository on GitHub.
+3. Choose Add file → Upload files.
+4. Upload the contents of the extracted folder, including the images and vendor folders. Keep their names and locations. Upload the contents, not the enclosing folder or ZIP.
+5. Commit the changes to the branch used by GitHub Pages.
+6. After Pages finishes publishing, refresh the site.
 
-## Artwork and photography
+Keep any existing custom domain configuration and CNAME file. If GitHub refuses to replace a file in the browser, open the file and use the pencil editor, or use GitHub Desktop to copy the extracted files into the repository and commit them.
 
-The SVG tailoring and sculpture studies are original illustrations for the site. The photographs in images/practice are third-party editorial studies. Replace them with Amiri’s own portfolio images or appropriately licensed material before commercial publication. Sources are listed in practice-image-sources.txt.
+## Design and behavior
 
-Review the biographical copy for accuracy before publishing.
+The site uses locally bundled Three.js for procedural architectural columns and a citrus study. Devices without WebGL retain the textured background and contact illustration. Reduced-motion preferences disable continuous motion. Image detail dialogs work with keyboard navigation.
 
-## Submission closure
+The 3D scene uses procedural materials. For photographic-level citrus and architectural realism, replace the procedural scene with professionally produced 3D models and photographic textures.
 
-The contact page displays the closure and early-2027 waitlist notice. The previous enquiry form is retained in an inert HTML template for future use. Restore it to the page and connect a receiving service when submissions reopen.
+## Content and image rights
+
+See amiri-image-sources.txt and practice-image-sources.txt for third-party image sources. Runway photographs are references to AMIRI designs, and are credited on the pages. Confirm permission for public and commercial use of all third-party images before publishing. Review biographical details for accuracy.
+
+## Enquiries
+
+Submissions remain closed until spring 2027. The future enquiry form is stored in an inert template and does not collect or send information. Connect a real receiving service before opening it.

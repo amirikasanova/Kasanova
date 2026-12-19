@@ -1,11 +1,126 @@
-/* Smooth page-to-page crossfade (Chrome, Edge, Safari 18+; ignored elsewhere) */
-@view-transition { navigation: auto; }
-::view-transition-old(root), ::view-transition-new(root) { animation-duration: .45s; animation-timing-function: ease; }
-
-/* Foreground 3D citrus scene. Sits above the page but never blocks clicks. */
-#scene { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 5; pointer-events: none; display: none; }
-.has-scene #scene { display: block; }
-
-@media (prefers-reduced-motion: reduce) {
-  @view-transition { navigation: none; }
+/* A quiet architectural ground, with the portfolio itself in the foreground. */
+:root {
+  --wall:#e6d2b4; --paper:#f8f1e5; --ink:#35271e; --muted:#59483a;
+  --gold:#80562d; --rule:#b99b75;
+  --serif:"Bodoni 72","Bodoni MT",Didot,"Times New Roman",serif;
+}
+html {background:#e6d2b4; scroll-padding-top:1rem}
+body {isolation:isolate; overflow-x:clip}
+.wallpaper, .theme-home .wallpaper, .theme-about .wallpaper,
+.theme-fashion .wallpaper, .theme-interior .wallpaper {
+ background:radial-gradient(ellipse at 19% 0%,#fff2d6 0%,transparent 47%),
+ linear-gradient(145deg,#e9d8bc,#d6bc98 55%,#ead8bb);
+}
+.wallpaper .wall-pattern,.wallpaper .wall-panels {display:none!important}
+.wallpaper .wall-grain {
+ display:block; background:url("grain.svg") repeat; opacity:.19; mix-blend-mode:multiply;
+}
+.wallpaper .wall-light {
+ background:radial-gradient(ellipse at var(--light-x,20%) var(--light-y,10%),#fff7df80,transparent 60%);
+}
+.wallpaper .wall-shade {opacity:0}
+#scene,.has-scene #scene {
+ position:fixed; inset:0; width:100%; height:100%; z-index:0;
+ pointer-events:none; display:block;
+}
+header.header,main,footer {position:relative; z-index:1}
+.header,footer,.text-frame,.essay,.annotated,.story-images figure,
+.collection-card,.home-photo,.hero-image,.about-photo,.contact-page,
+.practice-intro,.practice-copy,.practice-cta,.study,.hero-main,
+.availability-letter,.availability-art,.availability-note,.page-links,
+.collection-heading,.theme-home .home-copy,.theme-home .home-photo {
+ background:transparent; border:0; box-shadow:none;
+}
+.header,.theme-home .header,.theme-about .header,.theme-fashion .header,.theme-interior .header {
+ margin:0; padding:18px 5.5%; min-height:78px; border:0;
+ border-bottom:1px solid #a98d684d; box-shadow:none;
+ background:#f6ead7d9; backdrop-filter:blur(14px);
+}
+.wordmark {letter-spacing:.075em}
+nav a {color:#514032}
+.home-hero,.theme-home .home-hero {
+ grid-template-columns:minmax(0,1.05fr) minmax(0,.8fr);
+ gap:clamp(24px,6vw,110px); align-items:center; margin:0 5.5%;
+ padding:clamp(42px,8vh,120px) 0 25px; min-height:min(780px,82vh);
+}
+.home-copy,.theme-home .home-copy {grid-column:1;grid-row:1;padding:0;min-height:0}
+.home-copy h1,.theme-home .home-copy h1 {
+ font-size:clamp(4.3rem,9.5vw,11rem); line-height:.86; margin:24px 0;
+}
+.home-photo,.theme-home .home-photo {
+ grid-column:2;grid-row:1; padding:0; transform:none; position:relative;
+ width:100%; max-width:560px; justify-self:end;
+}
+.home-photo img,.theme-home .home-photo img {
+ width:100%;height:clamp(390px,60vh,760px);object-fit:cover;object-position:center 18%;
+ border-radius:48% 48% 2px 2px; box-shadow:0 20px 45px #62452e42;
+}
+.home-photo figcaption {font-size:.68rem!important;letter-spacing:.08em}
+.hero-foot,.theme-home .hero-foot {
+ background:transparent; border:0; border-top:1px solid #9f805a77; box-shadow:none;
+ padding:14px 0; transform:none;
+}
+.home-collection {margin:0; padding-top:clamp(28px,5vw,80px)}
+.collection-heading {padding:0;margin-bottom:30px}
+.collection-card {padding:0}
+.collection-card img {height:clamp(260px,34vw,560px); border-radius:2px}
+.theme-home .collection-card:hover {box-shadow:none}
+.collection-card span {border-bottom:1px solid #a98d6877}
+.practice {padding-top:clamp(38px,6vw,100px)}
+.practice-hero {margin-bottom:clamp(60px,9vw,150px)}
+.practice-intro,.practice-copy,.practice-cta {padding:clamp(12px,2vw,34px) 0}
+.practice-intro {border-top:0}
+.hero-main,.study {padding:0}
+.hero-art .hero-inset {padding:5px;background:#f1e1c8;box-shadow:0 10px 25px #4b342f42}
+.hero-main img,.practice-row > .study img {border-radius:2px}
+.practice-row {gap:clamp(28px,7vw,120px)}
+.practice-cta,.page-links,.essay {border-top:1px solid #a98d6877}
+.essay {padding:clamp(20px,3vw,50px) 0}
+.about-intro > div {padding:0}
+.about-photo,.hero-image,.story-images figure,.annotated {padding:0}
+.availability-letter::before {display:none}
+.availability-letter {padding:clamp(20px,3vw,48px) 0;text-align:left}
+.availability-seal {margin:0 0 18px}
+.availability-art {padding:0;transform:none}
+.availability-note {padding:16px 0;border-top:1px solid #a98d6877}
+.action,.button {background:#f7ebd8;border:1px solid #99764c}
+.action:hover,.button:hover {background:#e5ceaa}
+footer {margin:30px 5.5% 0;padding:22px 0;border-top:1px solid #a98d6877}
+.scene-detail {display:inline-block;color:var(--gold)}
+@media(max-width:700px) {
+ .header,.theme-home .header,.theme-about .header,.theme-fashion .header,.theme-interior .header {padding:15px 5.5%;gap:10px}
+ .home-hero,.theme-home .home-hero {grid-template-columns:1fr;gap:22px;padding:38px 0 12px;min-height:0}
+ .home-copy,.theme-home .home-copy {grid-column:1;grid-row:1}
+ .home-photo,.theme-home .home-photo {grid-column:1;grid-row:2;max-width:none}
+ .home-photo img,.theme-home .home-photo img {height:clamp(320px,105vw,530px)}
+ .home-copy h1,.theme-home .home-copy h1 {font-size:clamp(4rem,17vw,7rem)}
+ .practice-intro,.practice-copy {padding:12px 0}
+}
+@media(prefers-reduced-motion:reduce) {
+ *,*::before,*::after {animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+ @view-transition {navigation:none}
+}
+/* Contact has its own close-up composition. The illustration is the fallback. */
+.citrus-stage {position:relative; min-height:clamp(340px,42vw,660px);
+ aspect-ratio:1.12; overflow:hidden; background:radial-gradient(ellipse at 20% 10%,#fff0cb,#b69468);}
+.citrus-stage #scene {position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.citrus-stage > img {position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.has-scene .citrus-stage > img {display:none}
+.citrus-stage figcaption {position:absolute;bottom:8px;left:12px;z-index:2;color:#493220}
+.has-scene .citrus-stage figcaption {font-size:0}
+.detail-trigger {display:block;margin:10px 0 0;padding:5px 0;background:none;border:0;
+ border-bottom:1px solid #96734f;color:#604328;font:600 .72rem var(--sans);
+ letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.detail-dialog {border:0;background:#f6ebd9;color:#35271e;padding:clamp(16px,3vw,36px);
+ max-width:min(92vw,1000px);max-height:92vh;overflow:auto}
+.detail-dialog::backdrop {background:#35271ebd;backdrop-filter:blur(5px)}
+.detail-dialog img {max-height:70vh;width:auto;margin:auto;object-fit:contain}
+.detail-dialog p {margin-top:12px;line-height:1.5}
+.detail-close {display:block;margin:0 0 12px auto;background:transparent;border:1px solid #99764c;
+ padding:8px 15px;color:inherit;cursor:pointer}
+.study img,.collection-card img,.home-photo img {transition:filter .35s ease}
+.study:hover img,.collection-card:hover img {filter:brightness(1.04)}
+@media(max-width:700px) {
+ .citrus-stage {min-height:320px}
+ .header nav {gap:8px 16px}
 }
